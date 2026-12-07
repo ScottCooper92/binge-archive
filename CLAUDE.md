@@ -335,7 +335,7 @@ with the Sources settings, its licence page, and the hand-off Binge's "manage" r
 ## Kotlin, Gradle and Android
 
 - Kotlin via AGP's built-in support, `jvmTarget` 17, built and tested on JDK 21.
-- `compileSdk` 37, `minSdk` 26, `targetSdk` 36, and the AGP in `libs.versions.toml`, matching
+- `compileSdk` 37.1, `minSdk` 26, `targetSdk` 36, and the AGP in `libs.versions.toml`, matching
   binge-seerr.
 - The `org.jetbrains.kotlin.android` plugin is declared `apply false` in the root build and never
   applied. It puts the catalog's Kotlin on AGP's classpath. See the comment in `libs.versions.toml`.
