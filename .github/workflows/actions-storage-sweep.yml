@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   sweep:
-    uses: ScottCooper92/binge-ci/.github/workflows/actions-storage-sweep.yml@b2e28a6d7333cf19247a1db42152859dd20a7597 # v1.0.66
+    uses: ScottCooper92/binge-ci/.github/workflows/actions-storage-sweep.yml@45df3cfc521e4fc04d64b11399d569ab97804cf0 # v1.0.67
     with:
       max_age_days: 7
       dry_run: ${{ inputs.dry_run == true }}
