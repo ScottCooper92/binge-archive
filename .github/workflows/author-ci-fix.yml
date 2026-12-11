@@ -43,7 +43,7 @@ jobs:
       (github.event.workflow_run.event != 'schedule') &&
       (!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) &&
       (!github.event.workflow_run || github.event.workflow_run.head_repository.full_name == github.repository)
-    uses: ScottCooper92/binge-ci/.github/workflows/author-ci-fix.yml@c34892a468b77ebc2f92ef7ec716e27ad5c50d69 # v1.0.50
+    uses: ScottCooper92/binge-ci/.github/workflows/author-ci-fix.yml@b2e28a6d7333cf19247a1db42152859dd20a7597 # v1.0.66
     with:
       private_submodules: binge-design-system,binge-ci
       author_bot_id: ${{ vars.AUTHOR_BOT_ID }}
