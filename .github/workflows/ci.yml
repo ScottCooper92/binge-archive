@@ -60,7 +60,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: ScottCooper92/binge-ci/.github/workflows/submodule-pins.yml@45df3cfc521e4fc04d64b11399d569ab97804cf0 # v1.0.67
+    uses: ScottCooper92/binge-ci/.github/workflows/submodule-pins.yml@f526a99fbb81867ad1f44e3a9ac773ba7eef3ae3 # v1.0.69
     with:
       private_submodules: binge-design-system,binge-ci
     secrets:
@@ -304,7 +304,7 @@ jobs:
 
       # binge-ci's shared step: a pinned release verified against its published checksum, with
       # shellcheck at warning severity.
-      - uses: ScottCooper92/binge-ci/.github/actions/actionlint@45df3cfc521e4fc04d64b11399d569ab97804cf0 # v1.0.67
+      - uses: ScottCooper92/binge-ci/.github/actions/actionlint@f526a99fbb81867ad1f44e3a9ac773ba7eef3ae3 # v1.0.69
 
   # A red nightly has no PR or push to carry it, so without this it is a red mark in the
   # Actions tab that nothing points at. One issue stays open while the canary is red and
@@ -319,7 +319,7 @@ jobs:
     permissions:
       issues: write
     steps:
-      - uses: ScottCooper92/binge-ci/.github/actions/nightly-report@45df3cfc521e4fc04d64b11399d569ab97804cf0 # v1.0.67
+      - uses: ScottCooper92/binge-ci/.github/actions/nightly-report@f526a99fbb81867ad1f44e3a9ac773ba7eef3ae3 # v1.0.69
         with:
           result: ${{ needs.build.result }}
           title: Nightly CI is failing on main
