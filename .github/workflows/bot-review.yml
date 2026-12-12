@@ -64,7 +64,7 @@ jobs:
       (github.event_name != 'workflow_run' || github.event.workflow_run.event != 'schedule') &&
       (!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) &&
       (!github.event.workflow_run || github.event.workflow_run.head_repository.full_name == github.repository)
-    uses: ScottCooper92/binge-ci/.github/workflows/bot-review.yml@45df3cfc521e4fc04d64b11399d569ab97804cf0 # v1.0.67
+    uses: ScottCooper92/binge-ci/.github/workflows/bot-review.yml@f526a99fbb81867ad1f44e3a9ac773ba7eef3ae3 # v1.0.69
     with:
       private_submodules: binge-design-system,binge-ci
       dispatch_pr: ${{ inputs.pr }}
