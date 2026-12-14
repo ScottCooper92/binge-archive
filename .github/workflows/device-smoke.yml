@@ -115,7 +115,7 @@ jobs:
 
       # A miss is not a failure: the setup step below falls back to the full download and boot.
       - name: Restore AVD cache
-        uses: ScottCooper92/binge-ci/.github/actions/restore-avd-cache@f526a99fbb81867ad1f44e3a9ac773ba7eef3ae3 # v1.0.69
+        uses: ScottCooper92/binge-ci/.github/actions/restore-avd-cache@ecc60dc42705d32072a1903e9c9c16bd9ab5440d # v1.0.72
         with:
           device: smokeAtdApi34
           api-level: '34'
@@ -168,7 +168,7 @@ jobs:
         if: >
           !cancelled() && github.event_name == 'push' &&
           steps.setup-device.outcome == 'success'
-        uses: ScottCooper92/binge-ci/.github/actions/save-avd-cache@f526a99fbb81867ad1f44e3a9ac773ba7eef3ae3 # v1.0.69
+        uses: ScottCooper92/binge-ci/.github/actions/save-avd-cache@ecc60dc42705d32072a1903e9c9c16bd9ab5440d # v1.0.72
         with:
           device: smokeAtdApi34
           api-level: '34'
