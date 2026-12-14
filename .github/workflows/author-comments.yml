@@ -63,7 +63,7 @@ jobs:
     concurrency:
       group: author-comments-${{ github.event.issue.number || github.event.pull_request.number }}
       cancel-in-progress: false
-    uses: ScottCooper92/binge-ci/.github/workflows/author-comments.yml@f526a99fbb81867ad1f44e3a9ac773ba7eef3ae3 # v1.0.69
+    uses: ScottCooper92/binge-ci/.github/workflows/author-comments.yml@ecc60dc42705d32072a1903e9c9c16bd9ab5440d # v1.0.72
     with:
       private_submodules: binge-design-system,binge-ci
       author_bot_id: ${{ vars.AUTHOR_BOT_ID }}
